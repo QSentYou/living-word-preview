@@ -194,7 +194,7 @@
    "id": "b3",
    "label": "The Two Trees and the Command",
    "sub": "Genesis 2:9, 15–17",
-   "art": "art/eden/e3-trees.jpg",
+   "art": "art/eden/e3-p.jpg",
    "camera": {
     "from": {
      "fx": 0.24,
@@ -272,16 +272,6 @@
      "pulse": 0.12
     },
     {
-     "kit": "character",
-     "person": "adam",
-     "stage": "eden",
-     "dark": 0.94,
-     "rim": "#ffdca0",
-     "x": 0.5,
-     "y": 0.62,
-     "atCap": 1
-    },
-    {
      "kit": "mist",
      "count": 6,
      "color": "#e8f0d0",
@@ -293,19 +283,13 @@
      "color": "#ffe9a8"
     }
    ],
-   "ground": {
-    "y": 0.62,
-    "far": {
-     "y": 0.32,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/eden/e3-trees.jpg"
   },
   {
    "id": "b4",
    "label": "The Woman",
    "sub": "Genesis 2:21–24",
-   "art": "art/eden/e4-night.jpg",
+   "art": "art/eden/e4-p.jpg",
    "camera": {
     "from": {
      "fx": 0.5,
@@ -384,27 +368,6 @@
      "pulse": 0.08
     },
     {
-     "kit": "character",
-     "person": "adam",
-     "stage": "eden",
-     "dark": 0.94,
-     "rim": "#ffdca0",
-     "x": 0.6,
-     "y": 0.62,
-     "atCap": 0
-    },
-    {
-     "kit": "character",
-     "person": "eve",
-     "stage": "eden",
-     "dark": 0.94,
-     "rim": "#ffdca0",
-     "phase": 1.7,
-     "x": 0.66,
-     "y": 0.62,
-     "atCap": 1
-    },
-    {
      "kit": "mist",
      "count": 6,
      "color": "#b8c8f0",
@@ -416,19 +379,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "ground": {
-    "y": 0.62,
-    "far": {
-     "y": 0.32,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/eden/e4-night.jpg"
   },
   {
    "id": "b5",
    "label": "The Serpent",
    "sub": "Genesis 3:1–7",
-   "art": "art/eden/e5-serpent.jpg",
+   "art": "art/eden/e5-p.jpg",
    "camera": {
     "from": {
      "fx": 0.45,
@@ -498,27 +455,6 @@
      "pulse": 0.15
     },
     {
-     "kit": "character",
-     "person": "eve",
-     "stage": "eden",
-     "dark": 0.94,
-     "rim": "#ffdca0",
-     "phase": 1.7,
-     "x": 0.52,
-     "y": 0.66,
-     "atCap": 0
-    },
-    {
-     "kit": "character",
-     "person": "adam",
-     "stage": "eden",
-     "dark": 0.94,
-     "rim": "#ffdca0",
-     "x": 0.6,
-     "y": 0.66,
-     "atCap": 2
-    },
-    {
      "kit": "mist",
      "count": 6,
      "color": "#d8e8c8",
@@ -530,19 +466,13 @@
      "color": "#d8f0a0"
     }
    ],
-   "ground": {
-    "y": 0.66,
-    "far": {
-     "y": 0.36,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/eden/e5-serpent.jpg"
   },
   {
    "id": "b6",
    "label": "The Voice in the Garden",
    "sub": "Genesis 3:8–13",
-   "art": "art/eden/e6-evening.jpg",
+   "art": "art/eden/e6-p.jpg",
    "camera": {
     "from": {
      "fx": 0.55,
@@ -602,27 +532,6 @@
      "pulse": 0.1
     },
     {
-     "kit": "character",
-     "person": "adam",
-     "stage": "eden",
-     "dark": 0.97,
-     "rim": "#a98a4c",
-     "x": 0.3,
-     "y": 0.66,
-     "atCap": 0
-    },
-    {
-     "kit": "character",
-     "person": "eve",
-     "stage": "eden",
-     "dark": 0.97,
-     "rim": "#a98a4c",
-     "phase": 1.7,
-     "x": 0.35,
-     "y": 0.665,
-     "atCap": 0
-    },
-    {
      "kit": "mist",
      "count": 6,
      "color": "#f5d9a0",
@@ -634,19 +543,13 @@
      "color": "#ffd890"
     }
    ],
-   "ground": {
-    "y": 0.66,
-    "far": {
-     "y": 0.36,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/eden/e6-evening.jpg"
   },
   {
    "id": "b7",
    "label": "Thorns and Coats of Skins",
    "sub": "Genesis 3:14–21",
-   "art": "art/eden/e7-thorns.jpg",
+   "art": "art/eden/e7-p.jpg",
    "camera": {
     "from": {
      "fx": 0.55,
@@ -716,44 +619,15 @@
      "kit": "dust",
      "count": 70,
      "color": "#ffb070"
-    },
-    {
-     "kit": "character",
-     "person": "adam",
-     "stage": "after-eden",
-     "x": 0.42,
-     "y": 0.62,
-     "atCap": 2,
-     "fade": 4,
-     "dark": 0.6,
-     "rim": "#ff9a50"
-    },
-    {
-     "kit": "character",
-     "person": "eve",
-     "stage": "after-eden",
-     "x": 0.48,
-     "y": 0.62,
-     "atCap": 2,
-     "fade": 4,
-     "dark": 0.6,
-     "rim": "#ff9a50",
-     "phase": 1.7
     }
    ],
-   "ground": {
-    "y": 0.62,
-    "far": {
-     "y": 0.32,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/eden/e7-thorns.jpg"
   },
   {
    "id": "b8",
    "label": "East of Eden",
    "sub": "Genesis 3:22–24",
-   "art": "art/eden/e8-gate.jpg",
+   "art": "art/eden/e8-p.jpg",
    "camera": {
     "from": {
      "fx": 0.62,
@@ -850,49 +724,12 @@
      "grow": 3
     },
     {
-     "kit": "character",
-     "person": "adam",
-     "stage": "after-eden",
-     "x": 0.44,
-     "y": 0.7,
-     "to": {
-      "x": 0.37,
-      "y": 0.64
-     },
-     "moveDur": 16,
-     "atCap": 0,
-     "dark": 0.6,
-     "rim": "#ffb070"
-    },
-    {
-     "kit": "character",
-     "person": "eve",
-     "stage": "after-eden",
-     "x": 0.48,
-     "y": 0.7,
-     "to": {
-      "x": 0.41,
-      "y": 0.64
-     },
-     "moveDur": 16,
-     "atCap": 0,
-     "dark": 0.6,
-     "rim": "#ffb070",
-     "phase": 1.7
-    },
-    {
      "kit": "dust",
      "count": 60,
      "color": "#ffd890"
     }
    ],
-   "ground": {
-    "y": 0.7,
-    "far": {
-     "y": 0.4,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/eden/e8-gate.jpg"
   }
  ]
 }

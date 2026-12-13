@@ -15,7 +15,7 @@
    "id": "b1",
    "label": "The Sons of Adam",
    "sub": "Genesis 4:1–2",
-   "art": "art/cain/c1-home.jpg",
+   "art": "art/cain/c1-p.jpg",
    "camera": {
     "from": {
      "fx": 0.46,
@@ -92,50 +92,6 @@
      "grow": 3
     },
     {
-     "kit": "character",
-     "person": "adam",
-     "stage": "after-eden",
-     "dark": 0.65,
-     "rim": "#ffd9a0",
-     "x": 0.44,
-     "y": 0.6,
-     "atCap": 0,
-     "phase": 0
-    },
-    {
-     "kit": "character",
-     "person": "eve",
-     "stage": "after-eden",
-     "dark": 0.65,
-     "rim": "#ffd9a0",
-     "x": 0.49,
-     "y": 0.61,
-     "atCap": 0,
-     "phase": 1.7
-    },
-    {
-     "kit": "character",
-     "person": "cain",
-     "stage": "tiller",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.39,
-     "y": 0.63,
-     "atCap": 1,
-     "phase": 0.8
-    },
-    {
-     "kit": "character",
-     "person": "abel",
-     "stage": "shepherd",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.54,
-     "y": 0.63,
-     "atCap": 1,
-     "phase": 2.4
-    },
-    {
      "kit": "mist",
      "count": 8,
      "color": "#f0e0b8",
@@ -147,19 +103,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "ground": {
-    "y": 0.63,
-    "far": {
-     "y": 0.33,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/cain/c1-home.jpg"
   },
   {
    "id": "b2",
    "label": "The Two Offerings",
    "sub": "Genesis 4:3–5",
-   "art": "art/cain/c2-altars.jpg",
+   "art": "art/cain/c2-p.jpg",
    "camera": {
     "from": {
      "fx": 0.36,
@@ -235,28 +185,6 @@
      "pulse": 0.15
     },
     {
-     "kit": "character",
-     "person": "cain",
-     "stage": "tiller",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.46,
-     "y": 0.66,
-     "atCap": 0,
-     "phase": 0
-    },
-    {
-     "kit": "character",
-     "person": "abel",
-     "stage": "shepherd",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.55,
-     "y": 0.64,
-     "atCap": 1,
-     "phase": 2
-    },
-    {
      "kit": "mist",
      "count": 6,
      "color": "#d0c0a0",
@@ -268,19 +196,13 @@
      "color": "#ffe2a0"
     }
    ],
-   "ground": {
-    "y": 0.66,
-    "far": {
-     "y": 0.36,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/cain/c2-altars.jpg"
   },
   {
    "id": "b3",
    "label": "Sin Lieth at the Door",
    "sub": "Genesis 4:6–7",
-   "art": "art/cain/c3-door.jpg",
+   "art": "art/cain/c3-p.jpg",
    "camera": {
     "from": {
      "fx": 0.46,
@@ -348,17 +270,6 @@
      "pulse": 0.12
     },
     {
-     "kit": "character",
-     "person": "cain",
-     "stage": "tiller",
-     "dark": 0.85,
-     "rim": "#c8d0f0",
-     "x": 0.44,
-     "y": 0.62,
-     "atCap": 0,
-     "phase": 0
-    },
-    {
      "kit": "mist",
      "count": 10,
      "color": "#6a6a80",
@@ -370,13 +281,7 @@
      "color": "#c0b8a0"
     }
    ],
-   "ground": {
-    "y": 0.62,
-    "far": {
-     "y": 0.32,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/cain/c3-door.jpg"
   },
   {
    "id": "b4",
@@ -442,7 +347,7 @@
    "id": "b5",
    "label": "The Voice of Thy Brother’s Blood",
    "sub": "Genesis 4:9–12",
-   "art": "art/cain/c5-blood.jpg",
+   "art": "art/cain/c5-p.jpg",
    "camera": {
     "from": {
      "fx": 0.47,
@@ -521,17 +426,6 @@
      "y": 0.7
     },
     {
-     "kit": "character",
-     "person": "cain",
-     "stage": "tiller",
-     "dark": 0.85,
-     "rim": "#ffc090",
-     "x": 0.42,
-     "y": 0.6,
-     "atCap": 0,
-     "phase": 0
-    },
-    {
      "kit": "mist",
      "count": 8,
      "color": "#704050",
@@ -543,19 +437,13 @@
      "color": "#e0b890"
     }
    ],
-   "ground": {
-    "y": 0.6,
-    "far": {
-     "y": 0.3,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/cain/c5-blood.jpg"
   },
   {
    "id": "b6",
    "label": "The Land of Nod",
    "sub": "Genesis 4:13–16",
-   "art": "art/cain/c6-nod.jpg",
+   "art": "art/cain/c6-p.jpg",
    "camera": {
     "from": {
      "fx": 0.5,
@@ -637,22 +525,6 @@
      "pulse": 0.1
     },
     {
-     "kit": "character",
-     "person": "cain",
-     "stage": "wanderer",
-     "dark": 0.9,
-     "rim": "#ffd090",
-     "x": 0.5,
-     "y": 0.62,
-     "atCap": 0,
-     "phase": 0,
-     "to": {
-      "x": 0.5,
-      "y": 0.57
-     },
-     "moveDur": 30
-    },
-    {
      "kit": "mist",
      "count": 8,
      "color": "#8070a0",
@@ -664,19 +536,13 @@
      "color": "#d8c090"
     }
    ],
-   "ground": {
-    "y": 0.62,
-    "far": {
-     "y": 0.32,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/cain/c6-nod.jpg"
   },
   {
    "id": "b7",
    "label": "Seth, Appointed",
    "sub": "Genesis 4:25–26",
-   "art": "art/cain/c7-dawn.jpg",
+   "art": "art/cain/c7-p.jpg",
    "camera": {
     "from": {
      "fx": 0.5,
@@ -753,63 +619,12 @@
      "grow": 3
     },
     {
-     "kit": "character",
-     "person": "eve",
-     "stage": "after-eden",
-     "dark": 0.65,
-     "rim": "#ffd9a0",
-     "x": 0.52,
-     "y": 0.64,
-     "atCap": 0,
-     "phase": 1.7
-    },
-    {
-     "kit": "character",
-     "person": "adam",
-     "stage": "after-eden",
-     "dark": 0.65,
-     "rim": "#ffd9a0",
-     "x": 0.57,
-     "y": 0.64,
-     "atCap": 0,
-     "phase": 0
-    },
-    {
-     "kit": "character",
-     "person": "seth",
-     "stage": "child",
-     "dark": 0.65,
-     "rim": "#ffd9a0",
-     "x": 0.545,
-     "y": 0.65,
-     "atCap": 0,
-     "phase": 0.9
-    },
-    {
-     "kit": "character",
-     "person": "seth",
-     "stage": "man",
-     "dark": 0.65,
-     "rim": "#ffd9a0",
-     "x": 0.44,
-     "y": 0.66,
-     "atCap": 1,
-     "phase": 0,
-     "fade": 3
-    },
-    {
      "kit": "dust",
      "count": 90,
      "color": "#ffe2a0"
     }
    ],
-   "ground": {
-    "y": 0.66,
-    "far": {
-     "y": 0.36,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/cain/c7-dawn.jpg"
   }
  ]
 }
