@@ -1,0 +1,34 @@
+{
+ "_note": "Each image has its own flag. true = shown in the app. Flip to false to hide one image without a code change.",
+ "on": {
+  "portrait.jesus": true,
+  "portrait.mary": true,
+  "portrait.noah": true,
+  "portrait.abraham": true,
+  "portrait.moses": true,
+  "portrait.aaron": true,
+  "portrait.miriam": true,
+  "portrait.pharaoh": true,
+  "portrait.sarah": true,
+  "portrait.isaac": true,
+  "portrait.jacob": true,
+  "portrait.joseph": true,
+  "portrait.david": true,
+  "portrait.elijah": true,
+  "portrait.isaiah": true,
+  "portrait.daniel": true,
+  "portrait.peter": true,
+  "portrait.john": true,
+  "portrait.paul": true,
+  "angel.seraphim": false,
+  "angel.cherubim": false,
+  "angel.ophanim": true,
+  "angel.living-creatures": false
+ },
+ "captions": {
+  "angel.cherubim": "A painted interpretation of Ezekiel 1 and 10. The text also gives four faces (man, lion, ox, eagle), four wings, hands under the wings, and straight legs with feet like a calf’s, sparkling like burnished brass. Not every detail fits in one view.",
+  "angel.ophanim": "A painted interpretation of Ezekiel 1:15–21: a wheel in the middle of a wheel, bright as beryl, with rims full of eyes. The eyes are shown as small jewel-like lights.",
+  "angel.living-creatures": "A painted interpretation of Revelation 4:6–8: around the throne, a sea of glass like crystal and a rainbow like an emerald. The text also gives six wings on each creature, full of eyes within.",
+  "angel.seraphim": "Held back: the painting does not yet show six wings on each seraph (Isaiah 6:2)."
+ }
+}
