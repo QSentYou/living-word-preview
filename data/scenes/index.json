@@ -3,7 +3,6 @@
   "id": "gen-1-creation",
   "title": "In the Beginning",
   "status": "ready",
-  
   "ranges": [
    [
     "Gen",
@@ -15,6 +14,22 @@
   ],
   "deepLink": "#/scene/gen-1-creation",
   "file": "data/scenes/gen-1-creation.json"
+ },
+ {
+  "id": "gen-2-eden",
+  "title": "Eden and the Fall",
+  "status": "ready",
+  "ranges": [
+   [
+    "Gen",
+    2,
+    4,
+    3,
+    24
+   ]
+  ],
+  "deepLink": "#/scene/gen-2-eden",
+  "file": "data/scenes/gen-2-eden.json"
  },
  {
   "id": "exod-14-red-sea",
