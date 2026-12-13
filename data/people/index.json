@@ -16,6 +16,54 @@
 "count": 43
 },
 {
+"id": "noah",
+"name": "Noah",
+"title": "Righteous man who built the ark",
+"portrait": null,
+"stub": false,
+"count": 46
+},
+{
+"id": "abraham",
+"name": "Abraham",
+"title": "Father of the faithful",
+"portrait": null,
+"stub": false,
+"count": 210
+},
+{
+"id": "sarah",
+"name": "Sarah",
+"title": "Mother of nations",
+"portrait": null,
+"stub": false,
+"count": 47
+},
+{
+"id": "isaac",
+"name": "Isaac",
+"title": "Son of promise",
+"portrait": null,
+"stub": false,
+"count": 86
+},
+{
+"id": "jacob",
+"name": "Jacob",
+"title": "Israel, father of the twelve tribes",
+"portrait": null,
+"stub": false,
+"count": 173
+},
+{
+"id": "joseph",
+"name": "Joseph",
+"title": "Ruler in Egypt, son of Jacob",
+"portrait": null,
+"stub": false,
+"count": 148
+},
+{
 "id": "moses",
 "name": "Moses",
 "title": "Prophet, lawgiver, deliverer of Israel",
@@ -46,5 +94,77 @@
 "portrait": null,
 "stub": true,
 "count": 90
+},
+{
+"id": "david",
+"name": "David",
+"title": "Shepherd, psalmist and king of Israel",
+"portrait": null,
+"stub": false,
+"count": 968
+},
+{
+"id": "elijah",
+"name": "Elijah",
+"title": "Prophet of fire",
+"portrait": null,
+"stub": false,
+"count": 86
+},
+{
+"id": "isaiah",
+"name": "Isaiah",
+"title": "Prophet of Judah",
+"portrait": null,
+"stub": false,
+"count": 49
+},
+{
+"id": "daniel",
+"name": "Daniel",
+"title": "Prophet and statesman in Babylon",
+"portrait": null,
+"stub": false,
+"count": 69
+},
+{
+"id": "mary",
+"name": "Mary",
+"title": "Mother of Jesus",
+"portrait": null,
+"stub": false,
+"count": 26
+},
+{
+"id": "jesus",
+"name": "Jesus",
+"title": "Jesus Christ, the Son of God",
+"portrait": null,
+"stub": false,
+"count": 936
+},
+{
+"id": "peter",
+"name": "Peter",
+"title": "Apostle, the fisherman called by Jesus",
+"portrait": null,
+"stub": false,
+"count": 156
+},
+{
+"id": "john",
+"name": "John",
+"title": "Apostle and evangelist, the disciple whom Jesus loved",
+"portrait": null,
+"stub": false,
+"count": 46
+},
+{
+"id": "paul",
+"name": "Paul",
+"title": "Apostle to the Gentiles",
+"portrait": null,
+"stub": false,
+"count": 185
 }
 ]
