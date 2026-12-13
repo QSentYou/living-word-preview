@@ -32,6 +32,22 @@
   "file": "data/scenes/gen-2-eden.json"
  },
  {
+  "id": "gen-4-cain-abel",
+  "title": "Cain and Abel",
+  "status": "ready",
+  "ranges": [
+   [
+    "Gen",
+    4,
+    1,
+    4,
+    26
+   ]
+  ],
+  "deepLink": "#/scene/gen-4-cain-abel",
+  "file": "data/scenes/gen-4-cain-abel.json"
+ },
+ {
   "id": "exod-14-red-sea",
   "title": "The Red Sea",
   "status": "coming",

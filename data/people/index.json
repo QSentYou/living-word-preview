@@ -16,6 +16,30 @@
 "count": 43
 },
 {
+"id": "cain",
+"name": "Cain",
+"title": "The first farmer, who killed his brother",
+"portrait": null,
+"stub": false,
+"count": 29
+},
+{
+"id": "abel",
+"name": "Abel",
+"title": "The first shepherd and the first martyr",
+"portrait": null,
+"stub": false,
+"count": 30
+},
+{
+"id": "seth",
+"name": "Seth",
+"title": "Appointed in Abel’s place",
+"portrait": null,
+"stub": false,
+"count": 8
+},
+{
 "id": "noah",
 "name": "Noah",
 "title": "Righteous man who built the ark",
