@@ -1,0 +1,50 @@
+[
+{
+"id": "adam",
+"name": "Adam",
+"title": "The first man",
+"portrait": "art/people/adam.jpg",
+"stub": false,
+"count": 64
+},
+{
+"id": "eve",
+"name": "Eve",
+"title": "Mother of all living",
+"portrait": "art/people/eve.jpg",
+"stub": false,
+"count": 43
+},
+{
+"id": "moses",
+"name": "Moses",
+"title": "Prophet, lawgiver, deliverer of Israel",
+"portrait": null,
+"stub": true,
+"count": 784
+},
+{
+"id": "aaron",
+"name": "Aaron",
+"title": "First high priest of Israel",
+"portrait": null,
+"stub": true,
+"count": 331
+},
+{
+"id": "miriam",
+"name": "Miriam",
+"title": "Prophetess, sister of Moses and Aaron",
+"portrait": null,
+"stub": true,
+"count": 12
+},
+{
+"id": "pharaoh",
+"name": "Pharaoh of the Exodus",
+"title": "King of Egypt who opposed Moses",
+"portrait": null,
+"stub": true,
+"count": 90
+}
+]
