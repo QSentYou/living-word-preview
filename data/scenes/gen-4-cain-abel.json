@@ -61,6 +61,12 @@
     {
      "at": 3,
      "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/birds.mp3",
+     "vol": 0.12
     }
    ],
    "layers": [
@@ -234,7 +240,7 @@
      "stage": "tiller",
      "dark": 0.7,
      "rim": "#ffd9a0",
-     "x": 0.31,
+     "x": 0.46,
      "y": 0.66,
      "atCap": 0,
      "phase": 0
@@ -245,7 +251,7 @@
      "stage": "shepherd",
      "dark": 0.7,
      "rim": "#ffd9a0",
-     "x": 0.75,
+     "x": 0.55,
      "y": 0.64,
      "atCap": 1,
      "phase": 2
@@ -320,6 +326,12 @@
      "step": 1.2,
      "n": 8,
      "vol": 0.035
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.14
     }
    ],
    "layers": [
@@ -472,6 +484,12 @@
     {
      "at": 26,
      "cue": "boom"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.12
     }
    ],
    "layers": [
@@ -588,6 +606,12 @@
     {
      "at": 24,
      "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.16
     }
    ],
    "layers": [

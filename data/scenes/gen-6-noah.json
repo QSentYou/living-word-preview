@@ -53,6 +53,12 @@
     {
      "at": 14,
      "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.14
     }
    ],
    "layers": [
@@ -225,12 +231,12 @@
    "art": "art/noah/n3-enter.jpg",
    "camera": {
     "from": {
-     "fx": 0.45,
+     "fx": 0.38,
      "fy": 0.5,
      "z": 1.05
     },
     "to": {
-     "fx": 0.68,
+     "fx": 0.32,
      "fy": 0.55,
      "z": 1.15
     }
@@ -286,95 +292,8 @@
      "count": 8,
      "color": "#c0b8a8",
      "alpha": 0.06
-    },
-    {
-     "kit": "character",
-     "person": "noah",
-     "stage": "builder",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.7,
-     "atCap": 0,
-     "phase": 0.0
-    },
-    {
-     "kit": "character",
-     "person": "noahs-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.73,
-     "atCap": 0,
-     "phase": 0.7
-    },
-    {
-     "kit": "character",
-     "person": "shem",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.64,
-     "atCap": 0,
-     "phase": 1.4
-    },
-    {
-     "kit": "character",
-     "person": "shems-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.67,
-     "atCap": 0,
-     "phase": 2.0999999999999996
-    },
-    {
-     "kit": "character",
-     "person": "ham",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.79,
-     "atCap": 0,
-     "phase": 2.8
-    },
-    {
-     "kit": "character",
-     "person": "hams-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.82,
-     "atCap": 0,
-     "phase": 3.5
-    },
-    {
-     "kit": "character",
-     "person": "japheth",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.86,
-     "atCap": 0,
-     "phase": 4.199999999999999
-    },
-    {
-     "kit": "character",
-     "person": "japheths-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.89,
-     "atCap": 0,
-     "phase": 4.8999999999999995
     }
-   ],
-   "ground": {
-    "y": 0.74,
-    "far": {
-     "y": 0.44,
-     "s": 0.5
-    }
-   }
+   ]
   },
   {
    "id": "b4",
@@ -417,6 +336,12 @@
     {
      "at": 9,
      "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rain.mp3",
+     "vol": 0.18
     }
    ],
    "layers": [
@@ -494,6 +419,18 @@
     {
      "at": 14,
      "cue": "swell"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rain.mp3",
+     "vol": 0.3
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.12
     }
    ],
    "layers": [
@@ -555,6 +492,18 @@
     {
      "at": 20,
      "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/water.mp3",
+     "vol": 0.2
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/rain.mp3",
+     "vol": 0.08
     }
    ],
    "layers": [
@@ -635,6 +584,12 @@
     {
      "at": 18,
      "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/water.mp3",
+     "vol": 0.12
     }
    ],
    "layers": [
@@ -714,6 +669,12 @@
      "step": 0.8,
      "n": 14,
      "vol": 0.04
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/wind.mp3",
+     "vol": 0.08
     }
    ],
    "layers": [
@@ -1002,6 +963,12 @@
     {
      "at": 16,
      "cue": "bells"
+    },
+    {
+     "at": 0,
+     "cue": "sfx",
+     "src": "audio/birds.mp3",
+     "vol": 0.14
     }
    ],
    "layers": [

@@ -72,11 +72,27 @@
     6,
     1,
     9,
-    29
+    16
    ]
   ],
   "deepLink": "#/scene/gen-6-noah",
   "file": "data/scenes/gen-6-noah.json"
+ },
+ {
+  "id": "gen-11-babel",
+  "title": "The Tower of Babel",
+  "status": "ready",
+  "ranges": [
+   [
+    "Gen",
+    11,
+    1,
+    11,
+    9
+   ]
+  ],
+  "deepLink": "#/scene/gen-11-babel",
+  "file": "data/scenes/gen-11-babel.json"
  },
  {
   "id": "gen-22-abraham-isaac",
