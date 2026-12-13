@@ -20,15 +20,15 @@
   "portrait.peter": true,
   "portrait.john": true,
   "portrait.paul": true,
-  "angel.seraphim": false,
-  "angel.cherubim": false,
+  "angel.seraphim": true,
+  "angel.cherubim": true,
   "angel.ophanim": true,
   "angel.living-creatures": false
  },
  "captions": {
-  "angel.cherubim": "A painted interpretation of Ezekiel 1 and 10. The text also gives four faces (man, lion, ox, eagle), four wings, hands under the wings, and straight legs with feet like a calf’s, sparkling like burnished brass. Not every detail fits in one view.",
+  "angel.cherubim": "A painted interpretation of Ezekiel 1:5–11 and 10:14: four faces (a man, a lion, an ox and an eagle), four wings, the hands of a man under the wings, straight legs and feet like a calf’s, gleaming like burnished brass, amid fire and burning coals. The faces are drawn together so all four can be seen; the text sets them on the four sides.",
   "angel.ophanim": "A painted interpretation of Ezekiel 1:15–21: a wheel in the middle of a wheel, bright as beryl, with rims full of eyes. The eyes are shown as small jewel-like lights.",
-  "angel.living-creatures": "A painted interpretation of Revelation 4:6–8: around the throne, a sea of glass like crystal and a rainbow like an emerald. The text also gives six wings on each creature, full of eyes within.",
-  "angel.seraphim": "Held back: the painting does not yet show six wings on each seraph (Isaiah 6:2)."
+  "angel.living-creatures": "Held back: the lion and ox are shown in side view, so six wings on each cannot be counted (Revelation 4:8). The man and the eagle show six wings and eyes all around.",
+  "angel.seraphim": "A painted interpretation of Isaiah 6:2: each seraph has six wings. Two cover the face, two cover the feet, and two spread in flight. The text also has them standing above the throne and crying “Holy, holy, holy”, and one flying with a live coal from the altar (Isaiah 6:6); the coal is not shown here."
  }
 }
