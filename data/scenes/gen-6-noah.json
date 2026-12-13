@@ -15,17 +15,17 @@
    "id": "b1",
    "label": "The Earth Corrupt",
    "sub": "Genesis 6:5–9",
-   "art": "art/noah/n1-corrupt.jpg",
+   "art": "art/noah/n1-corrupt-p.jpg",
    "camera": {
     "from": {
-     "fx": 0.5,
+     "fx": 0.66,
      "fy": 0.5,
-     "z": 1.05
+     "z": 1.04
     },
     "to": {
-     "fx": 0.72,
+     "fx": 0.66,
      "fy": 0.55,
-     "z": 1.2
+     "z": 1.12
     }
    },
    "captions": [
@@ -84,41 +84,25 @@
      "kit": "dust",
      "count": 40,
      "color": "#c09070"
-    },
-    {
-     "kit": "character",
-     "person": "noah",
-     "stage": "builder",
-     "dark": 0.8,
-     "rim": "#ffc070",
-     "x": 0.72,
-     "atCap": 1,
-     "phase": 0
     }
    ],
-   "ground": {
-    "y": 0.66,
-    "far": {
-     "y": 0.36,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/noah/n1-corrupt.jpg"
   },
   {
    "id": "b2",
    "label": "Make Thee an Ark",
    "sub": "Genesis 6:14–16",
-   "art": "art/noah/n2-build.jpg",
+   "art": "art/noah/n2-build-p.jpg",
    "camera": {
     "from": {
-     "fx": 0.45,
+     "fx": 0.5,
      "fy": 0.5,
-     "z": 1.05
+     "z": 1.04
     },
     "to": {
-     "fx": 0.55,
+     "fx": 0.5,
      "fy": 0.55,
-     "z": 1.15
+     "z": 1.12
     }
    },
    "captions": [
@@ -174,55 +158,9 @@
      "kit": "dust",
      "count": 80,
      "color": "#ffe2a0"
-    },
-    {
-     "kit": "character",
-     "person": "noah",
-     "stage": "builder",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.55,
-     "atCap": 0,
-     "phase": 0
-    },
-    {
-     "kit": "character",
-     "person": "shem",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.6,
-     "atCap": 1,
-     "phase": 0.7
-    },
-    {
-     "kit": "character",
-     "person": "ham",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.64,
-     "atCap": 1,
-     "phase": 1.4
-    },
-    {
-     "kit": "character",
-     "person": "japheth",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.5,
-     "atCap": 1,
-     "phase": 2.1
     }
    ],
-   "ground": {
-    "y": 0.78,
-    "far": {
-     "y": 0.48,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/noah/n2-build.jpg"
   },
   {
    "id": "b3",
@@ -622,17 +560,17 @@
    "id": "b8",
    "label": "Upon the Mountains of Ararat",
    "sub": "Genesis 8:1–18",
-   "art": "art/noah/n8-ararat.jpg",
+   "art": "art/noah/n8-ararat-p.jpg",
    "camera": {
     "from": {
-     "fx": 0.5,
+     "fx": 0.4,
      "fy": 0.5,
-     "z": 1.05
+     "z": 1.04
     },
     "to": {
-     "fx": 0.55,
+     "fx": 0.4,
      "fy": 0.55,
-     "z": 1.2
+     "z": 1.12
     }
    },
    "captions": [
@@ -695,111 +633,25 @@
      "count": 8,
      "color": "#e0d8c8",
      "alpha": 0.08
-    },
-    {
-     "kit": "character",
-     "person": "noah",
-     "stage": "patriarch",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.55,
-     "atCap": 2,
-     "phase": 0.0
-    },
-    {
-     "kit": "character",
-     "person": "noahs-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.58,
-     "atCap": 2,
-     "phase": 0.7
-    },
-    {
-     "kit": "character",
-     "person": "shem",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.5,
-     "atCap": 2,
-     "phase": 1.4
-    },
-    {
-     "kit": "character",
-     "person": "shems-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.47,
-     "atCap": 2,
-     "phase": 2.0999999999999996
-    },
-    {
-     "kit": "character",
-     "person": "ham",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.62,
-     "atCap": 2,
-     "phase": 2.8
-    },
-    {
-     "kit": "character",
-     "person": "hams-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.65,
-     "atCap": 2,
-     "phase": 3.5
-    },
-    {
-     "kit": "character",
-     "person": "japheth",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.44,
-     "atCap": 2,
-     "phase": 4.199999999999999
-    },
-    {
-     "kit": "character",
-     "person": "japheths-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.41,
-     "atCap": 2,
-     "phase": 4.8999999999999995
     }
    ],
-   "ground": {
-    "y": 0.66,
-    "far": {
-     "y": 0.36,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/noah/n8-ararat.jpg"
   },
   {
    "id": "b9",
    "label": "The Altar",
    "sub": "Genesis 8:20–22",
-   "art": "art/noah/n9-altar.jpg",
+   "art": "art/noah/n9-altar-p.jpg",
    "camera": {
     "from": {
-     "fx": 0.25,
-     "fy": 0.55,
-     "z": 1.1
+     "fx": 0.5,
+     "fy": 0.5,
+     "z": 1.04
     },
     "to": {
-     "fx": 0.3,
+     "fx": 0.5,
      "fy": 0.55,
-     "z": 1.2
+     "z": 1.12
     }
    },
    "captions": [
@@ -846,81 +698,25 @@
      "count": 60,
      "color": "#ffe8c0",
      "y": 0.55
-    },
-    {
-     "kit": "character",
-     "person": "noah",
-     "stage": "patriarch",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.2,
-     "atCap": 0,
-     "phase": 0
-    },
-    {
-     "kit": "character",
-     "person": "noahs-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.25,
-     "atCap": 1,
-     "phase": 0.0
-    },
-    {
-     "kit": "character",
-     "person": "shem",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.29,
-     "atCap": 1,
-     "phase": 0.6
-    },
-    {
-     "kit": "character",
-     "person": "ham",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.33,
-     "atCap": 1,
-     "phase": 1.2
-    },
-    {
-     "kit": "character",
-     "person": "japheth",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.37,
-     "atCap": 1,
-     "phase": 1.7999999999999998
     }
    ],
-   "ground": {
-    "y": 0.62,
-    "far": {
-     "y": 0.32,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/noah/n9-altar.jpg"
   },
   {
    "id": "b10",
    "label": "The Bow in the Cloud",
    "sub": "Genesis 9:12–16",
-   "art": "art/noah/n10-rainbow.jpg",
+   "art": "art/noah/n10-rainbow-p.jpg",
    "camera": {
     "from": {
-     "fx": 0.5,
-     "fy": 0.45,
-     "z": 1.05
+     "fx": 0.44,
+     "fy": 0.5,
+     "z": 1.04
     },
     "to": {
-     "fx": 0.5,
-     "fy": 0.5,
-     "z": 1.15
+     "fx": 0.44,
+     "fy": 0.55,
+     "z": 1.12
     }
    },
    "captions": [
@@ -992,95 +788,9 @@
      "intensity": 0.18,
      "count": 14,
      "grow": 3
-    },
-    {
-     "kit": "character",
-     "person": "noah",
-     "stage": "patriarch",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.47,
-     "atCap": 0,
-     "phase": 0.0
-    },
-    {
-     "kit": "character",
-     "person": "noahs-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.5,
-     "atCap": 0,
-     "phase": 0.7
-    },
-    {
-     "kit": "character",
-     "person": "shem",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.42,
-     "atCap": 0,
-     "phase": 1.4
-    },
-    {
-     "kit": "character",
-     "person": "shems-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.39,
-     "atCap": 0,
-     "phase": 2.0999999999999996
-    },
-    {
-     "kit": "character",
-     "person": "ham",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.55,
-     "atCap": 0,
-     "phase": 2.8
-    },
-    {
-     "kit": "character",
-     "person": "hams-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.58,
-     "atCap": 0,
-     "phase": 3.5
-    },
-    {
-     "kit": "character",
-     "person": "japheth",
-     "stage": "son",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.36,
-     "atCap": 0,
-     "phase": 4.199999999999999
-    },
-    {
-     "kit": "character",
-     "person": "japheths-wife",
-     "stage": "ark",
-     "dark": 0.7,
-     "rim": "#ffd9a0",
-     "x": 0.33,
-     "atCap": 0,
-     "phase": 4.8999999999999995
     }
    ],
-   "ground": {
-    "y": 0.66,
-    "far": {
-     "y": 0.36,
-     "s": 0.5
-    }
-   }
+   "artFallback": "art/noah/n10-rainbow.jpg"
   }
  ]
 }
