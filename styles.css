@@ -108,3 +108,5 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 .p-cap q,.p-cap cite,.p-title small,.p-title b,.p-start *,.p-end *,.p-bot,.hero .eyebrow,.hero .lede,.hero .btn,.feature b,.feature small,.feature .in{text-shadow:var(--halo)}
 .hero .display,.p-start h1,.p-end h1{text-shadow:none;filter:drop-shadow(0 2px 3px #000a) drop-shadow(0 0 16px #000a)}
 .p-start .btn,.p-end .btn{text-shadow:none}
+
+.stage .spic{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:1px solid #d9b56a55;box-shadow:0 10px 30px #0008}@media(max-width:600px){.stage .spic{max-width:300px;margin:0 auto;display:block}}
