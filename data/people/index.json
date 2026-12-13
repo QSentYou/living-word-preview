@@ -48,6 +48,62 @@
 "count": 46
 },
 {
+"id": "noahs-wife",
+"name": "Noah’s wife",
+"title": "Mother of the new world",
+"portrait": null,
+"stub": false,
+"count": 5
+},
+{
+"id": "shem",
+"name": "Shem",
+"title": "Son of Noah, father of the Semites",
+"portrait": null,
+"stub": false,
+"count": 16
+},
+{
+"id": "ham",
+"name": "Ham",
+"title": "Son of Noah, father of Canaan",
+"portrait": null,
+"stub": false,
+"count": 10
+},
+{
+"id": "japheth",
+"name": "Japheth",
+"title": "Son of Noah, father of the coastland peoples",
+"portrait": null,
+"stub": false,
+"count": 11
+},
+{
+"id": "shems-wife",
+"name": "Shem’s wife",
+"title": "Wife of Shem",
+"portrait": null,
+"stub": false,
+"count": 5
+},
+{
+"id": "hams-wife",
+"name": "Ham’s wife",
+"title": "Wife of Ham",
+"portrait": null,
+"stub": false,
+"count": 5
+},
+{
+"id": "japheths-wife",
+"name": "Japheth’s wife",
+"title": "Wife of Japheth",
+"portrait": null,
+"stub": false,
+"count": 5
+},
+{
 "id": "abraham",
 "name": "Abraham",
 "title": "Father of the faithful",

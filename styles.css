@@ -110,3 +110,8 @@ textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#000
 .p-start .btn,.p-end .btn{text-shadow:none}
 
 .stage .spic{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:1px solid #d9b56a55;box-shadow:0 10px 30px #0008}@media(max-width:600px){.stage .spic{max-width:300px;margin:0 auto;display:block}}
+
+/* Beat title card: readable hold, brighter text, soft scrim */
+.p-title{isolation:isolate;padding:26px 0}.p-title:before{content:"";position:absolute;left:50%;top:50%;width:min(760px,100%);height:180%;transform:translate(-50%,-50%);z-index:-1;background:radial-gradient(ellipse 50% 50% at 50% 50%,#000000a8 0%,#00000066 45%,transparent 72%);pointer-events:none}
+.p-title b{color:#fff8ea;text-shadow:0 1px 2px #000d,0 0 14px #000c,0 0 34px #000a,0 0 48px #f3dca650}
+.p-title small{color:#ffe2a0;font-weight:600;text-shadow:0 1px 2px #000e,0 0 12px #000d,0 0 26px #000a}

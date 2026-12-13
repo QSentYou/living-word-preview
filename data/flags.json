@@ -33,15 +33,15 @@
   "stage.abel.shepherd": true,
   "stage.seth.child": true,
   "stage.seth.man": true,
-  "stage.adam.eden": false,
-  "stage.eve.eden": false
+  "stage.adam.eden": true,
+  "stage.eve.eden": true
  },
  "captions": {
   "angel.cherubim": "A painted interpretation of Ezekiel 1:5–11 and 10:14: four faces (a man, a lion, an ox and an eagle), four wings, the hands of a man under the wings, straight legs and feet like a calf’s, gleaming like burnished brass, amid fire and burning coals. The faces are drawn together so all four can be seen; the text sets them on the four sides.",
   "angel.ophanim": "A painted interpretation of Ezekiel 1:15–21: a wheel in the middle of a wheel, bright as beryl, with rims full of eyes. The eyes are shown as small jewel-like lights.",
   "angel.living-creatures": "Held back: the lion and ox are shown in side view, so six wings on each cannot be counted (Revelation 4:8). The man and the eagle show six wings and eyes all around.",
   "angel.seraphim": "A painted interpretation of Isaiah 6:2: each seraph has six wings. Two cover the face, two cover the feet, and two spread in flight. The text also has them standing above the throne and crying “Holy, holy, holy”, and one flying with a live coal from the altar (Isaiah 6:6); the coal is not shown here.",
-  "stage.adam.eden": "Held back: the painted candidate shows a hide cloak and a staff, but Adam in Eden wears nothing (Gen 2:25). Every attempt to paint him backlit and covered by foliage either clothed him against the stats or showed too much, so the silhouette stays.",
-  "stage.eve.eden": "Held back: the painted candidate shows a robe, but Eve in Eden is unclothed and veiled by her hair (Gen 2:25). Every attempt to paint her modestly while matching the stats failed, so the silhouette stays."
+  "stage.adam.eden": "Painted from the shoulders up, framed by Eden foliage and soft light (Gen 2:25). Approved by Fred.",
+  "stage.eve.eden": "Painted from the shoulders up, her long hair over her shoulders, framed by Eden foliage and soft light (Gen 2:25). Approved by Fred."
  }
 }

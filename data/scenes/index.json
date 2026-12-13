@@ -65,17 +65,18 @@
  {
   "id": "gen-6-noah",
   "title": "Noah and the Flood",
-  "status": "coming",
+  "status": "ready",
   "ranges": [
    [
     "Gen",
     6,
     1,
-    6,
-    999
+    9,
+    29
    ]
   ],
-  "deepLink": "#/scene/gen-6-noah"
+  "deepLink": "#/scene/gen-6-noah",
+  "file": "data/scenes/gen-6-noah.json"
  },
  {
   "id": "gen-22-abraham-isaac",
